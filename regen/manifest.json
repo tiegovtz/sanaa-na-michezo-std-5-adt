@@ -617,8 +617,8 @@
         "pg027_n0036": "7e0c3ccb8103b70e8d73e4d0180ed6be420c0429f718ffbc527ffc2d5d0985cf",
         "pg024_im002": "45b10c0b025e37269c869115684870d52e224c6d9a3dc17c93522644a80d5095",
         "pg028_n0026": "da450b11dc9f96f5536822a7b0db6e9700fe19685fa44c96d136e4856df1d897",
-        "pg023_im002": "7e2eeb8fbb04e38f57678e3e0b5712d62cce03336875e433205432a53f08e4af",
-        "pg025_im001": "07f0bb238be36eff9261a0c032b484639ce3ee30536d4ec3436ab68f10c48ef1",
+        "pg023_im002": "32aa3c8bcb60bd6f3bd5684be98b251adc02994a926ef1bfac2d3c7deed602df",
+        "pg025_im001": "28057ec2089f32fd7148ffbfe0aa54bfd8b43810393a811c42c1ce2989550f2c",
         "pg028_n0021": "9ee560f79851cd0cf08e96ec820ddcfd98e35931066378736128cca08ce20d22",
         "pg026_n0009": "81c53cd8f5d7ceca2c60171a9540b815c2f94309402fcbda3db6fd7d5802b9c8",
         "pg022_n0043": "2d68fca21aff1a15ec7a33007da78d3f681011cce42c2b8331ece6037ad63456",
@@ -634,7 +634,7 @@
         "pg026_n0007": "19072f398adc0cb56c22ca1079d467690e7eeb218126ced71ffb56bcce42a78d",
         "pg026_n0023": "21f76c23cbe8f3bc17ecb6cdb8b5c610f6ba4d945b872aea58c936b5263742ee",
         "pg028_n0023": "5523d614838e9f68c4a507be5e1f0b7de351e05d4854e56c663e33017fd6e0ae",
-        "pg024_im001": "809404677a061318306fdc1332aaa363ac41107abf3aa28e80058d4b17c0b17e",
+        "pg024_im001": "997d00d7b40e59d55c1d08ddcfddd03fa5206712c1c5b258e19518b7439e402a",
         "pg027_n0033": "58c200ffa3e60e7d4253fc7e83f94254bfb12750ac60550e8daed69d0484d152",
         "pg026_n0024": "0f974fd84477681aec946d2aecb9afc87306963c25172c016958da5fcb8bfe8e",
         "pg025_im004": "5964ccf127fc1d1978ea3697b08c6e9e87f590fee4a542c8e9586c923acf0808",
@@ -4848,7 +4848,27 @@
         "pg020_n0045": "531e3497d8116e765a4d4397ba5b1b53eaa793726a34b81f50d0cfab19d5fd88",
         "pg020_n0045_easy_read": "531e3497d8116e765a4d4397ba5b1b53eaa793726a34b81f50d0cfab19d5fd88",
         "pg002_n0011b": "bd3866f72e29a8c5cd60d9d7bc577b61926321d75e6818950d767a80834f59aa",
-        "pg002_n0011b_easy_read": "bd3866f72e29a8c5cd60d9d7bc577b61926321d75e6818950d767a80834f59aa"
+        "pg002_n0011b_easy_read": "bd3866f72e29a8c5cd60d9d7bc577b61926321d75e6818950d767a80834f59aa",
+        "pg031_n0004": "b3c6b1bf696c3eb9f7774c9c03a47d0443834f9de86f865c5b272c92276eab33",
+        "pg031_n0004_easy_read": "b3c6b1bf696c3eb9f7774c9c03a47d0443834f9de86f865c5b272c92276eab33",
+        "poc_do": "d2d5a8e96a3391e58a233dab3ee3b291383a7cfe74a2b07653a1cf2f9135cd5c",
+        "poc_re": "e8c272c85a67d188832dcbed26b8c0be2470c2979f4df9d2b777d5a3a58f40ab",
+        "poc_mi": "cadece42223383b4fefde164605ef22c641bf972c1feecf01bbfb2252d87fb9d",
+        "poc_fa": "bb78978b0987ba97238742a9821244afd85e55b9d55b1b68479bcc50449beb9d",
+        "poc_so": "ffb421626270b5ab825226c8b13d580c0f211994018dce33c891342c85ce2c9b",
+        "poc_ti": "5bb387a6dad34bfa6fe9fe50d96aed1419dc057b9bc2aad6f05e5e6676633ba3",
+        "poc_la": "0f8dcbb0cc2e40b155c194b74aa124676efe96eba54f46dffcb0e3166a40653e",
+        "poc_do2": "d2d5a8e96a3391e58a233dab3ee3b291383a7cfe74a2b07653a1cf2f9135cd5c",
+        "poc_do_v2": "d2d5a8e96a3391e58a233dab3ee3b291383a7cfe74a2b07653a1cf2f9135cd5c",
+        "poc_do_v3": "d2d5a8e96a3391e58a233dab3ee3b291383a7cfe74a2b07653a1cf2f9135cd5c",
+        "poc_fa_v2": "bb78978b0987ba97238742a9821244afd85e55b9d55b1b68479bcc50449beb9d",
+        "poc_la_v2": "0f8dcbb0cc2e40b155c194b74aa124676efe96eba54f46dffcb0e3166a40653e",
+        "poc_la_v3": "0f8dcbb0cc2e40b155c194b74aa124676efe96eba54f46dffcb0e3166a40653e",
+        "poc_ti_v2": "5bb387a6dad34bfa6fe9fe50d96aed1419dc057b9bc2aad6f05e5e6676633ba3",
+        "poc_ti_v3": "5bb387a6dad34bfa6fe9fe50d96aed1419dc057b9bc2aad6f05e5e6676633ba3",
+        "poc_do2_v2": "d2d5a8e96a3391e58a233dab3ee3b291383a7cfe74a2b07653a1cf2f9135cd5c",
+        "poc_do2_v3": "d2d5a8e96a3391e58a233dab3ee3b291383a7cfe74a2b07653a1cf2f9135cd5c",
+        "poc_fa_v3": "bb78978b0987ba97238742a9821244afd85e55b9d55b1b68479bcc50449beb9d"
       },
       "entrySettings": {
         "pg001_n0003": {
@@ -38725,6 +38745,146 @@
           "format": "wav"
         },
         "pg002_n0011b_easy_read": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "pg031_n0004": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "pg031_n0004_easy_read": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_do": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_re": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_mi": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_fa": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_so": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_ti": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_la": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_do2": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_do_v2": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_do_v3": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_fa_v2": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_la_v2": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_la_v3": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_ti_v2": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_ti_v3": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_do2_v2": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_do2_v3": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_fa_v3": {
           "provider": "gemini",
           "model": "gemini-2.5-flash-preview-tts",
           "voice": "Kore",
@@ -72607,6 +72767,146 @@
           "format": "wav"
         },
         "pg002_n0011b_easy_read": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "pg031_n0004": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "pg031_n0004_easy_read": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_do": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_re": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_mi": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_fa": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_so": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_ti": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_la": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_do2": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_do_v2": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_do_v3": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_fa_v2": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_la_v2": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_la_v3": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_ti_v2": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_ti_v3": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_do2_v2": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_do2_v3": {
+          "provider": "gemini",
+          "model": "gemini-2.5-flash-preview-tts",
+          "voice": "Kore",
+          "instructions": "Speak clearly, warmly, and naturally in Swahili.",
+          "format": "wav"
+        },
+        "poc_fa_v3": {
           "provider": "gemini",
           "model": "gemini-2.5-flash-preview-tts",
           "voice": "Kore",
