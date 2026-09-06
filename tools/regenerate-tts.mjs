@@ -110,6 +110,26 @@ const SPEECH_TEXT_OVERRIDES = {
   pg002_n0012_easy_read: "Piga namba mbili tano tano saba tatu tano sifuri nne moja moja sita nane.",
   pg002_n0011b: "Namba nyingine ya kupigia ni mbili tano tano saba tatu tano sifuri nne moja moja saba sifuri.",
   pg002_n0011b_easy_read: "Namba nyingine ya kupigia ni mbili tano tano saba tatu tano sifuri nne moja moja saba sifuri.",
+  // Netball position abbreviations like "(GK)" are embedded mid-sentence, not bare,
+  // so the generic bare-letter heuristic above doesn't catch them and they get
+  // mangled trying to sound out the letters with Swahili phonetics. Spell each one
+  // out with its English letter name instead. pg098_im001 also now leads with the
+  // full position names (not just the bare letters) per evaluator feedback.
+  pg098_im001: "Mchoro wa uwanja wa netiboli unaoonyesha nafasi za wachezaji: Golikipa (Jii Kei) na Mlinzi (Jii Dii) upande wa kushoto, Mlinzi wa pembeni (Dabuluyu Dii) katika robo ya ulinzi, Kiungo (Sii) katikati, Mshambuliaji (Jii Ei) na Mshambuliaji wa pembeni (Dabuluyu Ei) upande wa kulia, na Mfungaji (Jii Esu) katika eneo la goli la timu pinzani.",
+  pg098_n0006: "Golikipa (Jii Kei): Anaruhusiwa kucheza eneo la duara la goli lake na eneo la robo ya ulinzi la timu yake.",
+  pg098_n0006_easy_read: "Golikipa (Jii Kei): Anaweza kucheza:\n- eneo la duara la goli lake\n- eneo la robo ya ulinzi la timu yake",
+  pg098_n0009: "Mlinzi (Jii Dii): Anaruhusiwa kucheza eneo la duara la goli lake, eneo la robo ya ulinzi na robo ya katikati mwa uwanja.",
+  pg098_n0009_easy_read: "Mlinzi (Jii Dii): Anaweza kucheza:\n- eneo la duara la goli lake\n- eneo la robo ya ulinzi\n- eneo la robo ya katikati ya uwanja",
+  pg098_n0012: "Mlinzi wa pembeni (Dabuluyu Dii): Anaruhusiwa kucheza eneo la robo yake ya ulinzi na robo ya katikati mwa uwanja.",
+  pg098_n0012_easy_read: "Mlinzi wa pembeni (Dabuluyu Dii): Anaweza kucheza:\n- eneo la robo yake ya ulinzi\n- eneo la robo ya katikati ya uwanja",
+  pg098_n0015: "Kiungo (Sii): Anaruhusiwa kucheza eneo lolote la uwanja isipokuwa kwenye duara la goli lake na la mpinzani",
+  pg098_n0015_easy_read: "Kiungo (Sii): Anaweza kucheza sehemu zote za uwanja, isipokuwa:\n- duara la goli lake\n- duara la goli la mpinzani",
+  pg098_n0018: "Mshambuliaji (Jii Ei): Anaruhusiwa kucheza eneo la goli la timu pinzani, eneo la kushambulia na robo ya katikati ya uwanja.",
+  pg098_n0018_easy_read: "Mshambuliaji (Jii Ei): Anaweza kucheza:\n- eneo la goli la timu pinzani\n- eneo la kushambulia\n- eneo la robo ya katikati ya uwanja",
+  pg098_n0021: "Mfungaji (Jii Esu): Anaruhusiwa kucheza eneo la duara la goli la timu pinzani, na eneo la robo ya kushambulia.",
+  pg098_n0021_easy_read: "Mfungaji (Jii Esu): Anaweza kucheza:\n- eneo la duara la goli la timu pinzani\n- eneo la robo ya kushambulia",
+  pg098_n0024: "Mshambuliaji wa pembeni (Dabuluyu Ei): Anaruhusiwa kucheza eneo la robo ya katikati na eneo la robo ya kushambulia la timu pinzani.",
+  pg098_n0024_easy_read: "Mshambuliaji wa pembeni (Dabuluyu Ei): Anaweza kucheza:\n- eneo la robo ya katikati\n- eneo la robo ya kushambulia la timu pinzani",
 }
 
 function normalizeRegenSpeechText(text) {
@@ -156,7 +176,10 @@ function normalizeRegenSpeechText(text) {
   })
   // The © symbol gets mangled by TTS (heard as "zero"); read it as the letter C.
   const withoutCopyright = decoded.replace(/©/g, "C")
-  return withoutCopyright.replace(/\s+/g, " ").trim()
+  // "TET" (Taasisi ya Elimu Tanzania) gets read inconsistently as a bare acronym;
+  // speak it as the Swahili-style word "TETI" instead.
+  const withoutTET = withoutCopyright.replace(/\bTET\b/g, "TETI")
+  return withoutTET.replace(/\s+/g, " ").trim()
 }
 
 function isSpeakableText(text) {
